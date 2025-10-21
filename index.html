@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>jQuery UI</title>
+  <!-- jquery ui -->
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  
+  <div id="kanban">
+    <div class="column" data-col="todo">
+      <h3>Do zrobienia</h3>
+      <div class="task-list"></div>
+    </div>
+
+    <div class="column" data-col="doing">
+      <h3>W trakcie</h3>
+      <div class="task-list"></div>
+    </div>
+
+    <div class="column" data-col="done">
+      <h3>Zrobione</h3>
+      <div class="task-list"></div>
+    </div>
+  </div>
+
+  <div class="topbar">
+    <button id="addTaskBtn">Dodaj zadanie</button>
+    <button id="saveBtn">Zapisz (localStorage)</button>
+    <button id="loadBtn">Wczytaj (localStorage)</button>
+    <button id="clearBtn">Wyczysc zapis</button>
+  </div>
+
+  <div id="taskDialog" title="Dodaj nowe zadanie" style="display:none;">
+    <label for="taskText">Nazwa zadania:</label><br>
+    <input type="text" id="taskText" style="width:100%;" maxlength="200">
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

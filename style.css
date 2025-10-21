@@ -1,0 +1,103 @@
+
+* { box-sizing: border-box; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f6f7fb;
+  margin: 0;
+  padding: 20px;
+  color: #222;
+  
+}
+
+.topbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center; 
+  justify-content: center;
+}
+
+#kanban {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin: 50px auto;
+  display: flex;
+  align-items: center; 
+  justify-content: center;
+}
+
+
+.column {
+  background: #ffffff;
+  width: 280px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(30,30,30,0.06);
+  padding: 8px;
+}
+
+.column h3 {
+  margin: 0;
+  padding: 8px 6px;
+  text-align: center;
+  cursor: pointer;
+  font-size: 1.05rem;
+  user-select: none;
+}
+
+.task-list {
+  margin-top: 10px;
+  min-height: 60px;
+  padding: 6px;
+}
+
+.task {
+  background: linear-gradient(180deg,#fff8d6,#fff2b3);
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: move;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+  word-break: break-word;
+  position: relative;
+}
+
+
+.ui-selected {
+  border: 2px solid #2e86de;
+  background: #d6eaf8 !important;
+}
+
+
+.ui-state-highlight {
+  border: 2px dashed #bfc9d9;
+  height: 48px;
+  margin: 8px 0;
+  border-radius: 6px;
+  background: rgba(0,0,0,0.03);
+}
+
+/* to sa te takie uchwyty co mozna rozszerzac element*/
+.ui-resizable-handle {
+  background: #2e86de;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+button {
+  background: #2e86de;
+  color: white;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover { opacity: 0.95; }
+
+/* rezponsywnosc */
+@media (max-width: 900px) {
+  #kanban { flex-direction: column; }
+  .column { width: 100%; }
+}
